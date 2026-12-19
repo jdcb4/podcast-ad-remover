@@ -1,5 +1,12 @@
 # Podcast Ad Remover
 
+> [!IMPORTANT]
+> **This project is no longer maintained.** [Version 2.1.1](https://github.com/jdcb4/podcast-ad-remover/tree/v2.1.1) is the final release with local transcription. I'm keeping the source and release history here for reference. There are no further fixes or security updates planned.
+>
+> I've moved development to [Podcast Ad Remover Lite](https://github.com/jdcb4/podcast-ad-remover-lite). Lite keeps the library, editing and RSS feeds on your server. It sends audio to a cloud transcription provider, uses a cloud model for analysis and uses cloud speech synthesis for optional narration. Check your providers' privacy terms and pricing before switching.
+>
+> Lite has its own [Docker images](https://hub.docker.com/r/jdcb4/podcast-ad-remover-lite). Switching is optional. Back up your database and media and read the [migration guide](https://github.com/jdcb4/podcast-ad-remover-lite/blob/dev/Documentation/Deployment.md) before upgrading. The instructions below describe the original application.
+
 **Less skipping. More listening. Your usual podcast player.**
 
 Podcast Ad Remover is a self-hosted app that downloads podcast episodes, removes ads and other content you choose, and publishes replacement RSS feeds. Subscribe in your usual podcast player and let PAR handle new episodes.
